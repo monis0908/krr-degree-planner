@@ -1,0 +1,128 @@
+@prefix bsai: <http://nust.edu.pk/bsai#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://nust.edu.pk/bsai> a owl:Ontology ;
+    rdfs:label "BS Artificial Intelligence degree-planning knowledge base" .
+
+bsai:Course a owl:Class .
+bsai:Student a owl:Class .
+bsai:DegreeProgram a owl:Class .
+
+bsai:courseCode a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:string .
+bsai:courseTitle a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:string .
+bsai:credits a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:integer .
+bsai:offeredTerm a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range xsd:string .
+bsai:hasPrerequisite a owl:ObjectProperty, owl:TransitiveProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range bsai:Course .
+bsai:recommendedCreditLimit a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain bsai:DegreeProgram ;
+    rdfs:range xsd:integer .
+bsai:partOfProgram a owl:ObjectProperty ;
+    rdfs:domain bsai:Course ;
+    rdfs:range bsai:DegreeProgram .
+bsai:completed a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+bsai:eligibleFor a owl:ObjectProperty ;
+    rdfs:domain bsai:Student ;
+    rdfs:range bsai:Course .
+bsai:ruleText a owl:DatatypeProperty .
+
+bsai:BSAI a bsai:DegreeProgram ;
+    rdfs:label "BS Artificial Intelligence" ;
+    bsai:recommendedCreditLimit 15 .
+
+bsai:EligibilityRule a owl:NamedIndividual ;
+    bsai:ruleText """
+PREFIX bsai: <http://nust.edu.pk/bsai#>
+CONSTRUCT { ?student bsai:eligibleFor ?course . }
+WHERE {
+  ?student a bsai:Student .
+  ?course a bsai:Course .
+  FILTER NOT EXISTS {
+    ?course bsai:hasPrerequisite ?required .
+    FILTER NOT EXISTS { ?student bsai:completed ?required . }
+  }
+}
+""" .
+
+bsai:MATH101 a bsai:Course ;
+    bsai:courseCode "MATH-101" ;
+    bsai:courseTitle "Calculus I" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Fall" ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:MATH102 a bsai:Course ;
+    bsai:courseCode "MATH-102" ;
+    bsai:courseTitle "Linear Algebra" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Spring" ;
+    bsai:hasPrerequisite bsai:MATH101 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS101 a bsai:Course ;
+    bsai:courseCode "CS-101" ;
+    bsai:courseTitle "Programming Fundamentals" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Fall" ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS102 a bsai:Course ;
+    bsai:courseCode "CS-102" ;
+    bsai:courseTitle "Object-Oriented Programming" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Spring" ;
+    bsai:hasPrerequisite bsai:CS101 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS201 a bsai:Course ;
+    bsai:courseCode "CS-201" ;
+    bsai:courseTitle "Data Structures" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Fall" ;
+    bsai:hasPrerequisite bsai:CS102 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS202 a bsai:Course ;
+    bsai:courseCode "CS-202" ;
+    bsai:courseTitle "Discrete Structures" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Spring" ;
+    bsai:hasPrerequisite bsai:CS101 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:STAT201 a bsai:Course ;
+    bsai:courseCode "STAT-201" ;
+    bsai:courseTitle "Probability and Statistics" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Fall" ;
+    bsai:hasPrerequisite bsai:MATH101 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS301 a bsai:Course ;
+    bsai:courseCode "CS-301" ;
+    bsai:courseTitle "Artificial Intelligence" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Fall" ;
+    bsai:hasPrerequisite bsai:CS201, bsai:CS202, bsai:STAT201 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS302 a bsai:Course ;
+    bsai:courseCode "CS-302" ;
+    bsai:courseTitle "Machine Learning" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Spring" ;
+    bsai:hasPrerequisite bsai:CS201, bsai:MATH102, bsai:STAT201 ;
+    bsai:partOfProgram bsai:BSAI .
+bsai:CS348 a bsai:Course ;
+    bsai:courseCode "CS-348" ;
+    bsai:courseTitle "Knowledge Representation and Reasoning" ;
+    bsai:credits 3 ;
+    bsai:offeredTerm "Spring" ;
+    bsai:hasPrerequisite bsai:CS202 ;
+    bsai:partOfProgram bsai:BSAI .

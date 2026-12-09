@@ -1,0 +1,219 @@
+[
+  {
+    "id": "valid_freshman",
+    "scenario": "Freshman eligible for Object-Oriented Programming",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-102",
+      "completed_courses": ["CS-101"],
+      "target_semester": "Spring",
+      "planned_courses": ["CS-102", "CS-102L"],
+      "max_credits": 18
+    },
+    "expected": "eligible"
+  },
+  {
+    "id": "valid_semester_3",
+    "scenario": "Semester 3 student eligible for Data Structures",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-201",
+      "completed_courses": ["CS-101", "CS-102", "CS-202"],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-201", "CS-201L"],
+      "max_credits": 18
+    },
+    "expected": "eligible"
+  },
+  {
+    "id": "valid_semester_5",
+    "scenario": "Semester 5 student eligible for Artificial Intelligence",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-401",
+      "completed_courses": [
+        "CS-101", "CS-101L", "MATH-101", "ENG-101", "IT-101",
+        "CS-102", "CS-102L", "MATH-102", "CS-202", "HUM-101",
+        "CS-201", "CS-201L", "STAT-201", "CS-203", "HUM-201",
+        "CS-301", "CS-301L", "CS-302", "CS-302L", "CS-303", "MATH-201"
+      ],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-401", "CS-401L"],
+      "max_credits": 18
+    },
+    "expected": "eligible"
+  },
+  {
+    "id": "valid_senior_fyp",
+    "scenario": "Senior with at least 90 CH eligible for FYP-I",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-481",
+      "completed_courses": [
+        "CS-101", "CS-101L", "MATH-101", "ENG-101", "IT-101",
+        "CS-102", "CS-102L", "MATH-102", "CS-202", "HUM-101",
+        "CS-201", "CS-201L", "STAT-201", "CS-203", "HUM-201",
+        "CS-301", "CS-301L", "CS-302", "CS-302L", "CS-303", "MATH-201",
+        "CS-401", "CS-401L", "CS-402", "CS-403", "MATH-301",
+        "CS-411", "CS-411L", "CS-412", "CS-413", "CS-414"
+      ],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-481"],
+      "max_credits": 18
+    },
+    "expected": "eligible"
+  },
+  {
+    "id": "valid_concurrent_corequisite",
+    "scenario": "Course and lab scheduled concurrently",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-102",
+      "completed_courses": ["CS-101"],
+      "target_semester": "Spring",
+      "planned_courses": ["CS-102", "CS-102L"],
+      "max_credits": 18
+    },
+    "expected": "eligible"
+  },
+  {
+    "id": "invalid_missing_direct_prerequisite",
+    "scenario": "Direct prerequisite is not completed",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-102",
+      "completed_courses": [],
+      "target_semester": "Spring",
+      "planned_courses": ["CS-102", "CS-102L"],
+      "max_credits": 18
+    },
+    "expected": "ineligible"
+  },
+  {
+    "id": "invalid_missing_indirect_prerequisite",
+    "scenario": "Direct prerequisite is complete but an indirect prerequisite is missing",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-421",
+      "completed_courses": ["CS-411"],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-421"],
+      "max_credits": 18
+    },
+    "expected": "ineligible"
+  },
+  {
+    "id": "invalid_fall_course_in_spring",
+    "scenario": "Fall-only course requested for Spring",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-101",
+      "completed_courses": [],
+      "target_semester": "Spring",
+      "planned_courses": ["CS-101"],
+      "max_credits": 18
+    },
+    "expected": "ineligible"
+  },
+  {
+    "id": "invalid_reenrollment",
+    "scenario": "Student attempts to re-enroll in a completed course",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-101",
+      "completed_courses": ["CS-101"],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-101"],
+      "max_credits": 18
+    },
+    "expected": "ineligible"
+  },
+  {
+    "id": "invalid_fyp_below_90",
+    "scenario": "FYP-I prerequisites are complete but standing is below 90 CH",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-481",
+      "completed_courses": [
+        "CS-101", "CS-101L", "MATH-101", "ENG-101", "IT-101",
+        "CS-102", "CS-102L", "MATH-102", "CS-202", "HUM-101",
+        "CS-201", "CS-201L", "STAT-201", "CS-203", "HUM-201",
+        "CS-301", "CS-301L", "CS-302", "CS-302L", "CS-303", "MATH-201",
+        "CS-401", "CS-401L", "CS-402", "CS-403", "MATH-301", "CS-411"
+      ],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-481"],
+      "max_credits": 18
+    },
+    "expected": "ineligible"
+  },
+  {
+    "id": "invalid_missing_corequisite",
+    "scenario": "Lecture is planned without its required lab",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-102",
+      "completed_courses": ["CS-101"],
+      "target_semester": "Spring",
+      "planned_courses": ["CS-102"],
+      "max_credits": 18
+    },
+    "expected": "ineligible"
+  },
+  {
+    "id": "edge_credit_limit_above_21",
+    "scenario": "Requested credit limit is clamped to the 21 CH hard cap",
+    "type": "credit_limit",
+    "input": {
+      "completed_courses": [],
+      "planned_courses": ["CS-101", "MATH-101", "IT-101", "CS-102", "MATH-102", "CS-202"],
+      "max_credits": 30
+    },
+    "expected": "limit_exceeded"
+  },
+  {
+    "id": "edge_nonexistent_course",
+    "scenario": "Unknown course code is rejected",
+    "type": "invalid_course",
+    "input": {
+      "course_code": "CS-999",
+      "completed_courses": [],
+      "target_semester": "Fall",
+      "planned_courses": ["CS-999"],
+      "max_credits": 18
+    },
+    "expected": "invalid_input"
+  },
+  {
+    "id": "edge_duplicate_input",
+    "scenario": "Duplicate completed-course codes do not inflate credits",
+    "type": "eligibility",
+    "input": {
+      "course_code": "CS-102",
+      "completed_courses": ["CS-101", "CS-101", "CS-101"],
+      "target_semester": "Spring",
+      "planned_courses": ["CS-102", "CS-102L"],
+      "max_credits": 18
+    },
+    "expected": "eligible"
+  },
+  {
+    "id": "edge_all_courses_completed",
+    "scenario": "All courses completed yields an empty schedule and complete audit",
+    "type": "all_completed",
+    "input": {
+      "completed_courses": [
+        "CS-101", "CS-101L", "MATH-101", "ENG-101", "IT-101",
+        "CS-102", "CS-102L", "MATH-102", "CS-202", "HUM-101",
+        "CS-201", "CS-201L", "STAT-201", "CS-203", "HUM-201",
+        "CS-301", "CS-301L", "CS-302", "CS-302L", "CS-303", "MATH-201",
+        "CS-401", "CS-401L", "CS-402", "CS-403", "MATH-301",
+        "CS-411", "CS-411L", "CS-412", "CS-413", "CS-414",
+        "CS-421", "CS-431", "CS-431L", "CS-441", "CS-441L", "CS-481",
+        "CS-482", "CS-451", "CS-452", "HUM-301", "BUS-301"
+      ],
+      "max_credits": 18
+    },
+    "expected": "complete"
+  }
+]

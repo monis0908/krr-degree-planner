@@ -1,0 +1,1298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:bsai="http://nust.edu.pk/bsai#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_481">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-481</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Final Year Project I</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#CapstoneCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_402"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_481"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_402"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Semester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_302">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-302</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Database Systems</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_302L"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_302"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#isDefinedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#isDefinedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_441">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-441</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Computer Vision</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_441L"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_441"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_412">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-412</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Knowledge Representation and Reasoning</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_412"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_MATH_102">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MATH-102</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linear Algebra</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_MATH_201">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MATH-201</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Differential Equations</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_MATH_201"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_MATH_101">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MATH-101</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculus I</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_452">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-452</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robotics</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AIElectiveCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_413"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_452"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_413"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_STAT_201">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">STAT-201</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Probability and Statistics</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_202">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-202</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discrete Structures</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_403">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-403</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Computer Networks</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_403"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_421">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-421</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deep Learning</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_421"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedShort">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedShort"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_482">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-482</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Final Year Project II</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#CapstoneCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_481"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_481"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_402"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_482"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_451">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-451</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Data Mining</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AIElectiveCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_302"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_302"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_451"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_401">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-401</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Artificial Intelligence</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401L"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_303">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-303</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Operating Systems</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_303"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_201L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-201L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Data Structures Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_201L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTimeStamp">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_413">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-413</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Computer Architecture</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_413"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_431L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-431L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Natural Language Processing Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_431"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_431L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#language">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#GeneralEd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#courseCode"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#courseCode"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#courseCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#creditHours">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#creditHours"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#creditHours"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#creditHours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_IT_101">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IT-101</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction to Information Technology</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_IT_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#BSAI">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#DegreeProgram"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>BS Artificial Intelligence</rdfs:label>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#BSAI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_101">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-101</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Programming Fundamentals</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_302L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-302L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Database Systems Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_302"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_302L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#MathScience">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_HUM_301">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HUM-301</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Technology Ethics</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Both"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#GeneralEdCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_HUM_301"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_BUS_301">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BUS-301</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Entrepreneurship</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Both"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#GeneralEdCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_BUS_301"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#double">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_102">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-102</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Object-Oriented Programming</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102L"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_203">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-203</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Digital Logic Design</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#belongsToCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#belongsToCategory"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#belongsToCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#belongsToCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_HUM_201">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HUM-201</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Communication Skills</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Both"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#GeneralEdCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_HUM_201"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_431">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-431</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Natural Language Processing</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_431L"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_431"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#CapstoneCategory">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>Capstone</rdfs:label>
+    <bsai:categoryClass rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+    <bsai:requiredCategoryCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:requiredCategoryCredits>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#CapstoneCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_301">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-301</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algorithms</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301L"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_HUM_101">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HUM-101</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Islamic Studies</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Both"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#GeneralEdCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_HUM_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#categoryClass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#categoryClass"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#categoryClass"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#categoryClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_MATH_301">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MATH-301</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Numerical Methods</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_MATH_301"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_102L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-102L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Object-Oriented Programming Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_102L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_201">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-201</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Data Structures</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201L"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_414">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-414</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Data Communications</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_403"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_414"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_403"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_203"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_301L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-301L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algorithms Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_301L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Nothing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Student"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#DegreeProgram"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <owl:equivalentClass rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_411">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-411</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Machine Learning</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411L"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_STAT_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_301"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_MATH_101"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#eligibleFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Student"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#eligibleFor"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#eligibleFor"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#eligibleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#hasIndirectPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#hasIndirectPrerequisite"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#hasIndirectPrerequisite"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#hasIndirectPrerequisite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#priorVersion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#priorVersion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#hasIndirectPrerequisite"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#hasPrerequisite"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#hasPrerequisite"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#hasPrerequisite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#token">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#token"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#hasCorequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#hasCorequisite"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#hasCorequisite"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#hasCorequisite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#GeneralEdCategory">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>GeneralEd</rdfs:label>
+    <bsai:categoryClass rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <bsai:requiredCategoryCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</bsai:requiredCategoryCredits>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#GeneralEdCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_441L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-441L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Computer Vision Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_441"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_441L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_402">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-402</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Software Engineering</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_201"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_202"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_102"/>
+    <bsai:hasIndirectPrerequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_402"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_411L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-411L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Machine Learning Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_411"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_411L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#integer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#DegreeProgram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#DegreeProgram"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#DegreeProgram"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#DegreeProgram"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Spring">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>Spring</rdfs:label>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Spring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedLong">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedLong"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#domain">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#domain"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#decimal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:disjointWith rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#hasCompleted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Student"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#hasCompleted"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#hasCompleted"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#hasCompleted"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#short">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#short"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Student"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Student"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#courseTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#courseTitle"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#courseTitle"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#courseTitle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#AICore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_101L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-101L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Programming Fundamentals Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_101"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_101L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#ComputingCoreCategory">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>ComputingCore</rdfs:label>
+    <bsai:categoryClass rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <bsai:requiredCategoryCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">53</bsai:requiredCategoryCredits>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#ComputingCoreCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#positiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#RequirementCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#equivalentProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#equivalentProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#CapstoneCourse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#CapstoneCourse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#offeredIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#offeredIn"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#offeredIn"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#offeredIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#deprecated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#deprecated"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_CS_401L">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CS-401L</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Artificial Intelligence Lab</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+    <bsai:hasCorequisite rdf:resource="http://nust.edu.pk/bsai#Course_CS_401"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_CS_401L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#AICoreCategory">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>AICore</rdfs:label>
+    <bsai:categoryClass rdf:resource="http://nust.edu.pk/bsai#AICore"/>
+    <bsai:requiredCategoryCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</bsai:requiredCategoryCredits>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#AICoreCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#Name">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#comment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#float">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#normalizedString">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#normalizedString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NMTOKEN">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#NMTOKEN"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#ComputingCore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#ComputingCore"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#requiredCategoryCredits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#requiredCategoryCredits"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#requiredCategoryCredits"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#requiredCategoryCredits"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#minCompletedCredits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#minCompletedCredits"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#minCompletedCredits"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#minCompletedCredits"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#recommendedSemester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:equivalentProperty rdf:resource="http://nust.edu.pk/bsai#recommendedSemester"/>
+    <rdfs:subPropertyOf rdf:resource="http://nust.edu.pk/bsai#recommendedSemester"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#recommendedSemester"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#MathScienceCategory">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>MathScience</rdfs:label>
+    <bsai:categoryClass rdf:resource="http://nust.edu.pk/bsai#MathScience"/>
+    <bsai:requiredCategoryCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</bsai:requiredCategoryCredits>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#MathScienceCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#int">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#UniversityKnowledgeBase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#UniversityKnowledgeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#negativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#negativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Both">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>Both</rdfs:label>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Both"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Fall">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Semester"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>Fall</rdfs:label>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Fall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#SymmetricProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#disjointWith">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#disjointWith"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#equivalentClass">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#equivalentClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#anyURI">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#AIELective">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+    <owl:equivalentClass rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#Course_ENG_101">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#Course"/>
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#GeneralEd"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <bsai:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ENG-101</bsai:courseCode>
+    <bsai:courseTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Academic English</bsai:courseTitle>
+    <bsai:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</bsai:creditHours>
+    <bsai:recommendedSemester rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</bsai:recommendedSemester>
+    <bsai:minCompletedCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</bsai:minCompletedCredits>
+    <bsai:offeredIn rdf:resource="http://nust.edu.pk/bsai#Both"/>
+    <bsai:belongsToCategory rdf:resource="http://nust.edu.pk/bsai#GeneralEdCategory"/>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#Course_ENG_101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://nust.edu.pk/bsai#AIElectiveCategory">
+    <rdf:type rdf:resource="http://nust.edu.pk/bsai#RequirementCategory"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label>AIElective</rdfs:label>
+    <bsai:categoryClass rdf:resource="http://nust.edu.pk/bsai#AIELective"/>
+    <bsai:requiredCategoryCredits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</bsai:requiredCategoryCredits>
+    <owl:sameAs rdf:resource="http://nust.edu.pk/bsai#AIElectiveCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#nonPositiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#nonPositiveInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NCName">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#NCName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#HTML">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#HTML"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#TransitiveProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#backwardCompatibleWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#backwardCompatibleWith"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Literal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Thing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#byte">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#byte"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#versionInfo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#versionInfo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#sameAs">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#sameAs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#seeAlso">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#seeAlso"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#subPropertyOf">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#subPropertyOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#DatatypeProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#hexBinary">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#long">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedInt">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedInt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#AnnotationProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#base64Binary">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#base64Binary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#boolean">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#incompatibleWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#incompatibleWith"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Datatype">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedByte">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedByte"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#subClassOf">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#time">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#time"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#type">
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#type"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#range">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#range"/>
+  </rdf:Description>
+</rdf:RDF>

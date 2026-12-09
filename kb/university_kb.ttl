@@ -1,0 +1,1154 @@
+@prefix bsai: <http://nust.edu.pk/bsai#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bsai:BSAI a bsai:DegreeProgram,
+        owl:Thing ;
+    rdfs:label "BS Artificial Intelligence" ;
+    owl:sameAs bsai:BSAI .
+
+bsai:Course_BUS_301 a bsai:Course,
+        bsai:GeneralEd,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:GeneralEdCategory ;
+    bsai:courseCode "BUS-301"^^xsd:string ;
+    bsai:courseTitle "Entrepreneurship"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Both ;
+    bsai:recommendedSemester 8 ;
+    owl:sameAs bsai:Course_BUS_301 .
+
+bsai:Course_CS_303 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-303"^^xsd:string ;
+    bsai:courseTitle "Operating Systems"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202 ;
+    bsai:hasPrerequisite bsai:Course_CS_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 4 ;
+    owl:sameAs bsai:Course_CS_303 .
+
+bsai:Course_CS_412 a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-412"^^xsd:string ;
+    bsai:courseTitle "Knowledge Representation and Reasoning"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301 ;
+    bsai:hasPrerequisite bsai:Course_CS_202,
+        bsai:Course_CS_301 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 6 ;
+    owl:sameAs bsai:Course_CS_412 .
+
+bsai:Course_CS_414 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-414"^^xsd:string ;
+    bsai:courseTitle "Data Communications"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_203,
+        bsai:Course_CS_403 ;
+    bsai:hasPrerequisite bsai:Course_CS_403 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 6 ;
+    owl:sameAs bsai:Course_CS_414 .
+
+bsai:Course_CS_421 a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-421"^^xsd:string ;
+    bsai:courseTitle "Deep Learning"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_CS_411,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_411 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 7 ;
+    owl:sameAs bsai:Course_CS_421 .
+
+bsai:Course_CS_451 a bsai:AIELective,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AIElectiveCategory ;
+    bsai:courseCode "CS-451"^^xsd:string ;
+    bsai:courseTitle "Data Mining"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_302,
+        bsai:Course_CS_401,
+        bsai:Course_CS_411,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_302,
+        bsai:Course_CS_411 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 8 ;
+    owl:sameAs bsai:Course_CS_451 .
+
+bsai:Course_CS_452 a bsai:AIELective,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AIElectiveCategory ;
+    bsai:courseCode "CS-452"^^xsd:string ;
+    bsai:courseTitle "Robotics"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_203,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_CS_413,
+        bsai:Course_MATH_101,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_401,
+        bsai:Course_CS_413 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 8 ;
+    owl:sameAs bsai:Course_CS_452 .
+
+bsai:Course_CS_482 a bsai:CapstoneCourse,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:CapstoneCategory ;
+    bsai:courseCode "CS-482"^^xsd:string ;
+    bsai:courseTitle "Final Year Project II"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_CS_402,
+        bsai:Course_CS_411,
+        bsai:Course_CS_481,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_481 ;
+    bsai:minCompletedCredits 90 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 8 ;
+    owl:sameAs bsai:Course_CS_482 .
+
+bsai:Course_ENG_101 a bsai:Course,
+        bsai:GeneralEd,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:GeneralEdCategory ;
+    bsai:courseCode "ENG-101"^^xsd:string ;
+    bsai:courseTitle "Academic English"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Both ;
+    bsai:recommendedSemester 1 ;
+    owl:sameAs bsai:Course_ENG_101 .
+
+bsai:Course_HUM_101 a bsai:Course,
+        bsai:GeneralEd,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:GeneralEdCategory ;
+    bsai:courseCode "HUM-101"^^xsd:string ;
+    bsai:courseTitle "Islamic Studies"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Both ;
+    bsai:recommendedSemester 2 ;
+    owl:sameAs bsai:Course_HUM_101 .
+
+bsai:Course_HUM_201 a bsai:Course,
+        bsai:GeneralEd,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:GeneralEdCategory ;
+    bsai:courseCode "HUM-201"^^xsd:string ;
+    bsai:courseTitle "Communication Skills"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Both ;
+    bsai:recommendedSemester 3 ;
+    owl:sameAs bsai:Course_HUM_201 .
+
+bsai:Course_HUM_301 a bsai:Course,
+        bsai:GeneralEd,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:GeneralEdCategory ;
+    bsai:courseCode "HUM-301"^^xsd:string ;
+    bsai:courseTitle "Technology Ethics"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Both ;
+    bsai:recommendedSemester 8 ;
+    owl:sameAs bsai:Course_HUM_301 .
+
+bsai:Course_IT_101 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "IT-101"^^xsd:string ;
+    bsai:courseTitle "Introduction to Information Technology"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 1 ;
+    owl:sameAs bsai:Course_IT_101 .
+
+bsai:Course_MATH_201 a bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:MathScienceCategory ;
+    bsai:courseCode "MATH-201"^^xsd:string ;
+    bsai:courseTitle "Differential Equations"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_MATH_101,
+        bsai:Course_MATH_102 ;
+    bsai:hasPrerequisite bsai:Course_MATH_102 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 4 ;
+    owl:sameAs bsai:Course_MATH_201 .
+
+bsai:Course_MATH_301 a bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:MathScienceCategory ;
+    bsai:courseCode "MATH-301"^^xsd:string ;
+    bsai:courseTitle "Numerical Methods"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102 ;
+    bsai:hasPrerequisite bsai:Course_CS_201,
+        bsai:Course_MATH_102 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 5 ;
+    owl:sameAs bsai:Course_MATH_301 .
+
+bsai:UniversityKnowledgeBase a owl:Ontology ;
+    owl:sameAs bsai:UniversityKnowledgeBase .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:sameAs xsd:boolean .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:disjointWith xsd:string ;
+    owl:sameAs xsd:decimal .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:disjointWith owl:sameAs owl:disjointWith .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+bsai:Course_CS_101L a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-101L"^^xsd:string ;
+    bsai:courseTitle "Programming Fundamentals Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_101 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 1 ;
+    owl:sameAs bsai:Course_CS_101L .
+
+bsai:Course_CS_102L a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-102L"^^xsd:string ;
+    bsai:courseTitle "Object-Oriented Programming Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_102 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 2 ;
+    owl:sameAs bsai:Course_CS_102L .
+
+bsai:Course_CS_201L a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-201L"^^xsd:string ;
+    bsai:courseTitle "Data Structures Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 3 ;
+    owl:sameAs bsai:Course_CS_201L .
+
+bsai:Course_CS_301L a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-301L"^^xsd:string ;
+    bsai:courseTitle "Algorithms Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_301 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 4 ;
+    owl:sameAs bsai:Course_CS_301L .
+
+bsai:Course_CS_302L a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-302L"^^xsd:string ;
+    bsai:courseTitle "Database Systems Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_302 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 4 ;
+    owl:sameAs bsai:Course_CS_302L .
+
+bsai:Course_CS_401L a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-401L"^^xsd:string ;
+    bsai:courseTitle "Artificial Intelligence Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_401 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 5 ;
+    owl:sameAs bsai:Course_CS_401L .
+
+bsai:Course_CS_411L a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-411L"^^xsd:string ;
+    bsai:courseTitle "Machine Learning Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_411 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 6 ;
+    owl:sameAs bsai:Course_CS_411L .
+
+bsai:Course_CS_431 a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-431"^^xsd:string ;
+    bsai:courseTitle "Natural Language Processing"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_431L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_CS_411,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_202,
+        bsai:Course_CS_411 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 7 ;
+    owl:sameAs bsai:Course_CS_431 .
+
+bsai:Course_CS_431L a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-431L"^^xsd:string ;
+    bsai:courseTitle "Natural Language Processing Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_431 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 7 ;
+    owl:sameAs bsai:Course_CS_431L .
+
+bsai:Course_CS_441 a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-441"^^xsd:string ;
+    bsai:courseTitle "Computer Vision"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_441L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_CS_411,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_411,
+        bsai:Course_MATH_102 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 7 ;
+    owl:sameAs bsai:Course_CS_441 .
+
+bsai:Course_CS_441L a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-441L"^^xsd:string ;
+    bsai:courseTitle "Computer Vision Lab"^^xsd:string ;
+    bsai:creditHours 1 ;
+    bsai:hasCorequisite bsai:Course_CS_441 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 7 ;
+    owl:sameAs bsai:Course_CS_441L .
+
+owl:Ontology owl:sameAs owl:Ontology .
+
+owl:SymmetricProperty owl:sameAs owl:SymmetricProperty .
+
+owl:TransitiveProperty owl:sameAs owl:TransitiveProperty .
+
+bsai:AIElectiveCategory a bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:label "AIElective" ;
+    bsai:categoryClass bsai:AIELective ;
+    bsai:requiredCategoryCredits 6 ;
+    owl:sameAs bsai:AIElectiveCategory .
+
+bsai:CapstoneCategory a bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:label "Capstone" ;
+    bsai:categoryClass bsai:CapstoneCourse ;
+    bsai:requiredCategoryCredits 7 ;
+    owl:sameAs bsai:CapstoneCategory .
+
+bsai:Course_CS_403 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-403"^^xsd:string ;
+    bsai:courseTitle "Computer Networks"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_203 ;
+    bsai:hasPrerequisite bsai:Course_CS_203 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 5 ;
+    owl:sameAs bsai:Course_CS_403 .
+
+bsai:Course_CS_413 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-413"^^xsd:string ;
+    bsai:courseTitle "Computer Architecture"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_203 ;
+    bsai:hasPrerequisite bsai:Course_CS_203 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 6 ;
+    owl:sameAs bsai:Course_CS_413 .
+
+bsai:Course_CS_481 a bsai:CapstoneCourse,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:CapstoneCategory ;
+    bsai:courseCode "CS-481"^^xsd:string ;
+    bsai:courseTitle "Final Year Project I"^^xsd:string ;
+    bsai:creditHours 3 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_CS_402,
+        bsai:Course_CS_411,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_402,
+        bsai:Course_CS_411 ;
+    bsai:minCompletedCredits 90 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 7 ;
+    owl:sameAs bsai:Course_CS_481 .
+
+bsai:belongsToCategory a owl:ObjectProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:belongsToCategory ;
+    owl:equivalentProperty bsai:belongsToCategory ;
+    owl:sameAs bsai:belongsToCategory .
+
+bsai:categoryClass a owl:ObjectProperty ;
+    rdfs:domain bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:range owl:Class ;
+    rdfs:subPropertyOf bsai:categoryClass ;
+    owl:equivalentProperty bsai:categoryClass ;
+    owl:sameAs bsai:categoryClass .
+
+bsai:courseCode a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bsai:courseCode ;
+    owl:equivalentProperty bsai:courseCode ;
+    owl:sameAs bsai:courseCode .
+
+bsai:courseTitle a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bsai:courseTitle ;
+    owl:equivalentProperty bsai:courseTitle ;
+    owl:sameAs bsai:courseTitle .
+
+bsai:creditHours a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bsai:creditHours ;
+    owl:equivalentProperty bsai:creditHours ;
+    owl:sameAs bsai:creditHours .
+
+bsai:eligibleFor a owl:ObjectProperty ;
+    rdfs:domain bsai:Student,
+        owl:Thing ;
+    rdfs:range bsai:Course,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:eligibleFor ;
+    owl:equivalentProperty bsai:eligibleFor ;
+    owl:sameAs bsai:eligibleFor .
+
+bsai:hasCompleted a owl:ObjectProperty ;
+    rdfs:domain bsai:Student,
+        owl:Thing ;
+    rdfs:range bsai:Course,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:hasCompleted ;
+    owl:equivalentProperty bsai:hasCompleted ;
+    owl:sameAs bsai:hasCompleted .
+
+bsai:hasCorequisite a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range bsai:Course,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:hasCorequisite ;
+    owl:equivalentProperty bsai:hasCorequisite ;
+    owl:sameAs bsai:hasCorequisite .
+
+bsai:hasPrerequisite a owl:ObjectProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range bsai:Course,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:hasIndirectPrerequisite,
+        bsai:hasPrerequisite ;
+    owl:equivalentProperty bsai:hasPrerequisite ;
+    owl:sameAs bsai:hasPrerequisite .
+
+bsai:minCompletedCredits a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bsai:minCompletedCredits ;
+    owl:equivalentProperty bsai:minCompletedCredits ;
+    owl:sameAs bsai:minCompletedCredits .
+
+bsai:offeredIn a owl:ObjectProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range bsai:Semester,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:offeredIn ;
+    owl:equivalentProperty bsai:offeredIn ;
+    owl:sameAs bsai:offeredIn .
+
+bsai:recommendedSemester a owl:DatatypeProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bsai:recommendedSemester ;
+    owl:equivalentProperty bsai:recommendedSemester ;
+    owl:sameAs bsai:recommendedSemester .
+
+bsai:requiredCategoryCredits a owl:DatatypeProperty ;
+    rdfs:domain bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bsai:requiredCategoryCredits ;
+    owl:equivalentProperty bsai:requiredCategoryCredits ;
+    owl:sameAs bsai:requiredCategoryCredits .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf bsai:AICore,
+        bsai:AIELective,
+        bsai:CapstoneCourse,
+        bsai:ComputingCore,
+        bsai:Course,
+        bsai:DegreeProgram,
+        bsai:GeneralEd,
+        bsai:MathScience,
+        bsai:RequirementCategory,
+        bsai:Semester,
+        bsai:Student,
+        owl:Nothing,
+        owl:Thing ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+bsai:Course_CS_302 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-302"^^xsd:string ;
+    bsai:courseTitle "Database Systems"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_302L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202 ;
+    bsai:hasPrerequisite bsai:Course_CS_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 4 ;
+    owl:sameAs bsai:Course_CS_302 .
+
+bsai:Course_CS_402 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-402"^^xsd:string ;
+    bsai:courseTitle "Software Engineering"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202 ;
+    bsai:hasPrerequisite bsai:Course_CS_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 5 ;
+    owl:sameAs bsai:Course_CS_402 .
+
+bsai:hasIndirectPrerequisite a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:domain bsai:Course,
+        owl:Thing ;
+    rdfs:range bsai:Course,
+        owl:Thing ;
+    rdfs:subPropertyOf bsai:hasIndirectPrerequisite ;
+    owl:equivalentProperty bsai:hasIndirectPrerequisite ;
+    owl:sameAs bsai:hasIndirectPrerequisite .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+bsai:DegreeProgram a owl:Class ;
+    rdfs:subClassOf bsai:DegreeProgram,
+        owl:Thing ;
+    owl:equivalentClass bsai:DegreeProgram ;
+    owl:sameAs bsai:DegreeProgram .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+bsai:Both a bsai:Semester,
+        owl:Thing ;
+    rdfs:label "Both" ;
+    owl:sameAs bsai:Both .
+
+bsai:GeneralEdCategory a bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:label "GeneralEd" ;
+    bsai:categoryClass bsai:GeneralEd ;
+    bsai:requiredCategoryCredits 15 ;
+    owl:sameAs bsai:GeneralEdCategory .
+
+bsai:Student a owl:Class ;
+    rdfs:subClassOf bsai:Student,
+        owl:Thing ;
+    owl:equivalentClass bsai:Student ;
+    owl:sameAs bsai:Student .
+
+bsai:AIELective a owl:Class ;
+    rdfs:subClassOf bsai:AIELective,
+        bsai:Course,
+        owl:Thing ;
+    owl:equivalentClass bsai:AIELective ;
+    owl:sameAs bsai:AIELective .
+
+bsai:CapstoneCourse a owl:Class ;
+    rdfs:subClassOf bsai:CapstoneCourse,
+        bsai:Course,
+        owl:Thing ;
+    owl:equivalentClass bsai:CapstoneCourse ;
+    owl:sameAs bsai:CapstoneCourse .
+
+bsai:Course_CS_203 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-203"^^xsd:string ;
+    bsai:courseTitle "Digital Logic Design"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102 ;
+    bsai:hasPrerequisite bsai:Course_CS_102 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 3 ;
+    owl:sameAs bsai:Course_CS_203 .
+
+bsai:MathScienceCategory a bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:label "MathScience" ;
+    bsai:categoryClass bsai:MathScience ;
+    bsai:requiredCategoryCredits 24 ;
+    owl:sameAs bsai:MathScienceCategory .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+bsai:Semester a owl:Class ;
+    rdfs:subClassOf bsai:Semester,
+        owl:Thing ;
+    owl:equivalentClass bsai:Semester ;
+    owl:sameAs bsai:Semester .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+bsai:GeneralEd a owl:Class ;
+    rdfs:subClassOf bsai:Course,
+        bsai:GeneralEd,
+        owl:Thing ;
+    owl:equivalentClass bsai:GeneralEd ;
+    owl:sameAs bsai:GeneralEd .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+bsai:AICoreCategory a bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:label "AICore" ;
+    bsai:categoryClass bsai:AICore ;
+    bsai:requiredCategoryCredits 28 ;
+    owl:sameAs bsai:AICoreCategory .
+
+bsai:MathScience a owl:Class ;
+    rdfs:subClassOf bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    owl:equivalentClass bsai:MathScience ;
+    owl:sameAs bsai:MathScience .
+
+bsai:Course_CS_401 a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-401"^^xsd:string ;
+    bsai:courseTitle "Artificial Intelligence"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_401L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_MATH_101,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_STAT_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 5 ;
+    owl:sameAs bsai:Course_CS_401 .
+
+bsai:Course_STAT_201 a bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:MathScienceCategory ;
+    bsai:courseCode "STAT-201"^^xsd:string ;
+    bsai:courseTitle "Probability and Statistics"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_MATH_101 ;
+    bsai:hasPrerequisite bsai:Course_MATH_101 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 3 ;
+    owl:sameAs bsai:Course_STAT_201 .
+
+bsai:Course_CS_411 a bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:AICoreCategory ;
+    bsai:courseCode "CS-411"^^xsd:string ;
+    bsai:courseTitle "Machine Learning"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_411L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202,
+        bsai:Course_CS_301,
+        bsai:Course_CS_401,
+        bsai:Course_MATH_101,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:hasPrerequisite bsai:Course_CS_401,
+        bsai:Course_MATH_102,
+        bsai:Course_STAT_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 6 ;
+    owl:sameAs bsai:Course_CS_411 .
+
+bsai:RequirementCategory a owl:Class ;
+    rdfs:subClassOf bsai:RequirementCategory,
+        owl:Thing ;
+    owl:equivalentClass bsai:RequirementCategory ;
+    owl:sameAs bsai:RequirementCategory .
+
+bsai:Course_CS_301 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-301"^^xsd:string ;
+    bsai:courseTitle "Algorithms"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_301L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_201,
+        bsai:Course_CS_202 ;
+    bsai:hasPrerequisite bsai:Course_CS_201 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 4 ;
+    owl:sameAs bsai:Course_CS_301 .
+
+bsai:Course_MATH_102 a bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:MathScienceCategory ;
+    bsai:courseCode "MATH-102"^^xsd:string ;
+    bsai:courseTitle "Linear Algebra"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_MATH_101 ;
+    bsai:hasPrerequisite bsai:Course_MATH_101 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 2 ;
+    owl:sameAs bsai:Course_MATH_102 .
+
+bsai:AICore a owl:Class ;
+    rdfs:subClassOf bsai:AICore,
+        bsai:Course,
+        owl:Thing ;
+    owl:equivalentClass bsai:AICore ;
+    owl:sameAs bsai:AICore .
+
+owl:Class owl:sameAs owl:Class .
+
+bsai:Course_MATH_101 a bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:MathScienceCategory ;
+    bsai:courseCode "MATH-101"^^xsd:string ;
+    bsai:courseTitle "Calculus I"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 1 ;
+    owl:sameAs bsai:Course_MATH_101 .
+
+bsai:ComputingCoreCategory a bsai:RequirementCategory,
+        owl:Thing ;
+    rdfs:label "ComputingCore" ;
+    bsai:categoryClass bsai:ComputingCore ;
+    bsai:requiredCategoryCredits 53 ;
+    owl:sameAs bsai:ComputingCoreCategory .
+
+bsai:Spring a bsai:Semester,
+        owl:Thing ;
+    rdfs:label "Spring" ;
+    owl:sameAs bsai:Spring .
+
+bsai:Fall a bsai:Semester,
+        owl:Thing ;
+    rdfs:label "Fall" ;
+    owl:sameAs bsai:Fall .
+
+bsai:Course_CS_202 a bsai:Course,
+        bsai:MathScience,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:MathScienceCategory ;
+    bsai:courseCode "CS-202"^^xsd:string ;
+    bsai:courseTitle "Discrete Structures"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101 ;
+    bsai:hasPrerequisite bsai:Course_CS_101 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 2 ;
+    owl:sameAs bsai:Course_CS_202 .
+
+bsai:ComputingCore a owl:Class ;
+    rdfs:subClassOf bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    owl:equivalentClass bsai:ComputingCore ;
+    owl:sameAs bsai:ComputingCore .
+
+bsai:Course_CS_201 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-201"^^xsd:string ;
+    bsai:courseTitle "Data Structures"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_201L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101,
+        bsai:Course_CS_102,
+        bsai:Course_CS_202 ;
+    bsai:hasPrerequisite bsai:Course_CS_102,
+        bsai:Course_CS_202 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 3 ;
+    owl:sameAs bsai:Course_CS_201 .
+
+bsai:Course_CS_102 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-102"^^xsd:string ;
+    bsai:courseTitle "Object-Oriented Programming"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_102L ;
+    bsai:hasIndirectPrerequisite bsai:Course_CS_101 ;
+    bsai:hasPrerequisite bsai:Course_CS_101 ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Spring ;
+    bsai:recommendedSemester 2 ;
+    owl:sameAs bsai:Course_CS_102 .
+
+bsai:Course_CS_101 a bsai:ComputingCore,
+        bsai:Course,
+        owl:Thing ;
+    bsai:belongsToCategory bsai:ComputingCoreCategory ;
+    bsai:courseCode "CS-101"^^xsd:string ;
+    bsai:courseTitle "Programming Fundamentals"^^xsd:string ;
+    bsai:creditHours 4 ;
+    bsai:hasCorequisite bsai:Course_CS_101L ;
+    bsai:minCompletedCredits 0 ;
+    bsai:offeredIn bsai:Fall ;
+    bsai:recommendedSemester 1 ;
+    owl:sameAs bsai:Course_CS_101 .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+bsai:Course a owl:Class ;
+    rdfs:subClassOf bsai:Course,
+        owl:Thing ;
+    owl:equivalentClass bsai:Course ;
+    owl:sameAs bsai:Course .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+
